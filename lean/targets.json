@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b3f99e7d145ef74be5fd2c6e5ebe61991d9346a0c56be3a77c01c1d2552325f8",
-      "source": {
-        "revision": "8cda36bf846b5ffb0d423a18b4fd5ffcd79b7e44",
-        "path": "README.md",
-        "sha256": "535330372bba0ae8551c1863ee07310fa7d70708a36aa5964df4995a255d20b4",
-        "authors": [
-          "Paul Erdős",
-          "John L. Selfridge"
-        ],
-        "locator": "Printed p. 28, opening paragraph and equations (5) and (6) on printed p. 27. Erdős Problems 137 clarifies the length of at least three.",
-        "prior_credit": "Paul Erdős credits himself and John L. Selfridge with the conjecture. Their perfect-power theorem is related. Thomas F. Bloom indexes the equivalent question about a powerful product as Problem 137."
-      },
       "reading": {
         "en": {
           "statement": "Does every product of at least three consecutive positive integers have a prime divisor occurring with exponent exactly $1$?",
@@ -36,7 +23,44 @@
           "title": "埃尔德什与塞尔弗里奇关于连续整数乘积存在一次素因子的猜想",
           "value": "用素因子指数恰为一刻画强幂数提问，并明确至少三项的范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "x=0、n=3 时乘积为 1·2·3。n=2 超出范围，8·9=2³·3² 显示两项不能纳入当前全称陈述。",
+        "correspondence": {
+          "conclusion": "每个合规块都存在素数 p 且其指数恰为 1。对正乘积，这等价于 p 整除乘积且 p² 不整除乘积，也就是该乘积不是强幂数。",
+          "correspondence": "由 E137 的强幂数定义及素因数分解，E137 存在问的否定等价于冻结的全称命题。反过来，冻结命题的否定恰给出一个至少三项的强幂数乘积，回答 E137 以肯定。",
+          "definitions": "式（5）的两个素数族分别为 p≤n 和 p>n，合在一起给出 P(x,n) 的完整素因子分解。式（6）逐素数计其指数，恰与 product.factorization p 的值对应。",
+          "hypotheses": "x∈ℕ、n∈ℕ 且 3≤n。取 m=x+1，m 遍历所有正整数起点。有限区间 (x,x+n] 恰含 x+1 到 x+n 共 n 项。",
+          "reviewer": "site-review-xVGGL7VcVMYNnxAdcbGFgy3q9-qPBZUD-zzOwictryE",
+          "scope": "核对 Er82c 原刊、E137 主问、ErSe75 的相关定理及猜想、冻结稿、管理投影、Lean 源文和同版 KaTeX 输出。审查为来源与静态语义核对。",
+          "source_statement": "Er82c 印刷第 27 页式（5）（6）定义乘积和素因子指数，第 28 页首段要求至少一个指数为 1。E137 主问明确限至少三项，并采用是否存在强幂数乘积的问法。"
+        },
+        "dependencies": "静态核对 Mathlib 的自然数有限区间、有限积、素性及分解指数写法。Lean elaboration、CI 与证明回执不在本次审查范围。",
+        "domains": "自然数 x 是块首项的前驱，包含 x=0。自然数 n 是项数。自然数素数 p 由 p.Prime 约束。",
+        "evidence": {
+          "audit_sha256": "cadffc49774aafae99646fd62b53a5f0d561b9d32ac0d8a97bdf74eca10d5a9d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a206a86ee448118badbce42a71f0e7fd610d5b703efc91d767ca58da49d7a445"
+        },
+        "nonvacuity": "每个 x∈ℕ 都有合规的 n=3，任意合规块含 n 个正整数且乘积至少为 6。结论中素数由乘积决定。",
+        "preparer": "site-publication-8cda36bf846b5ffb0d423a18b4fd5ffcd79b7e44",
+        "reviewer": "site-review-xVGGL7VcVMYNnxAdcbGFgy3q9-qPBZUD-zzOwictryE",
+        "source_sha256": "535330372bba0ae8551c1863ee07310fa7d70708a36aa5964df4995a255d20b4",
+        "target_digest": "b3f99e7d145ef74be5fd2c6e5ebe61991d9346a0c56be3a77c01c1d2552325f8"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 28, opening paragraph and equations (5) and (6) on printed p. 27. Erdős Problems 137 clarifies the length of at least three.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős credits himself and John L. Selfridge with the conjecture. Their perfect-power theorem is related. Thomas F. Bloom indexes the equivalent question about a powerful product as Problem 137.",
+        "revision": "8cda36bf846b5ffb0d423a18b4fd5ffcd79b7e44",
+        "sha256": "535330372bba0ae8551c1863ee07310fa7d70708a36aa5964df4995a255d20b4"
+      },
+      "state": "ready",
+      "target_digest": "b3f99e7d145ef74be5fd2c6e5ebe61991d9346a0c56be3a77c01c1d2552325f8"
     }
   }
 }
